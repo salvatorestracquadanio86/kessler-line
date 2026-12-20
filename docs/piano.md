@@ -26,17 +26,18 @@ Legenda: `[ ]` da fare · `[x]` fatto · `[~]` in corso
 - [x] Installare le dipendenze Python (`numpy`, `soundfile`)
 - [x] Scaricare GUT 9.7.1 in `addons/gut`
 - [x] Verificare che tutto funzioni e registrare l'uso del disco in [[ambiente-sviluppo]]
-- [ ] Primo commit (vault + `CLAUDE.md` + GUT)
+- [x] Primo commit (vault + `CLAUDE.md` + GUT)
+- [ ] **Push su GitHub** — serve il login dello sviluppatore (vedi [[ambiente-sviluppo]])
 
-## M0 — Setup del progetto
-- [ ] `project.godot`: 1080×1920, verticale, touch, scena principale vuota
-- [ ] Struttura delle cartelle ([[struttura-cartelle]]) con `assets/LICENSES.md`
-- [ ] GUT in `addons/gut`, abilitato, con un test di prova che passa da riga di comando
-- [ ] `.gitignore` per Godot
-- [ ] `art/style.json` (palette) e bozza di `art/STYLE_GUIDE.md`
-- [ ] Commit e push
-- **Come provarla:** aprire il progetto con l'editor, avviare (F5) → finestra vuota verticale;
-  lanciare i test da riga di comando → 1 test verde.
+## M0 — Setup del progetto ✅
+- [x] `project.godot`: 1080×1920, verticale, touch, renderer Mobile, scena principale vuota
+- [x] Struttura delle cartelle ([[struttura-cartelle]]) con `assets/LICENSES.md`
+- [x] GUT in `addons/gut`, abilitato, `.gutconfig.json`, test che passano da riga di comando
+- [x] `.gitignore` e `.gitattributes` (fine riga LF)
+- [x] `art/style.json` (palette) e bozza di `art/STYLE_GUIDE.md`
+- [x] Commit
+- [ ] Approvazione dello style guide (con 2–3 esempi, prima della produzione in serie in M4)
+- **Come provarla:** vedi la voce M0 in [[log]].
 
 ## M1 — Motore di battaglia
 - [ ] Chiudere le domande Q-01…Q-16 ([[domande-aperte]]) e registrarle in [[decisions]]

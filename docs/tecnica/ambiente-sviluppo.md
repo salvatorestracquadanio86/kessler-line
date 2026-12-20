@@ -42,9 +42,22 @@ $godot = "C:\SourceCode\_tools\godot\Godot_v4.7.2-stable_win64_console.exe"
 # Aprire l'editor sul progetto
 & "C:\SourceCode\_tools\godot\Godot_v4.7.2-stable_win64.exe" --editor --path C:\SourceCode\kessler-line
 
-# Test
-& $godot --headless --path C:\SourceCode\kessler-line -s addons/gut/gut_cmdln.gd -gdir=res://tests -gexit
+# Test (le opzioni stanno in .gutconfig.json)
+& $godot --headless --path C:\SourceCode\kessler-line -s addons/gut/gut_cmdln.gd
+
+# Avviare il gioco e salvare 3 fotogrammi PNG (verifica visiva senza editor)
+& $godot --path C:\SourceCode\kessler-line --write-movie C:\SourceCode\_tools\preview\frame.png --quit-after 3
 ```
+
+## Push su GitHub
+In questo terminale non c'è un login a GitHub (nessun gestore di credenziali, `gh` non installato).
+Il primo push va fatto dallo sviluppatore in un proprio terminale:
+```powershell
+cd C:\SourceCode\kessler-line
+git config --global credential.helper manager   # Git Credential Manager, incluso in Git per Windows
+git push -u origin main                          # si apre il browser per il login
+```
+Dopo il primo login le credenziali restano salvate e i push successivi funzionano anche da Claude.
 
 ## Spazio disco
 Budget disponibile all'inizio: ~50 GB (57,9 GB liberi su C:).

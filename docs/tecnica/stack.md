@@ -19,13 +19,24 @@ fonti: CLAUDE.md §4
 | Asset | Script Python in `art/generators/` + shader Godot | Vedi [[stile-e-pipeline]] |
 | Android | JDK 17 + Android SDK | Vedi [[ambiente-sviluppo]] |
 
-## Comandi utili (da completare in M0)
+## Impostazioni del progetto (M0)
+| Impostazione | Valore | Perché |
+|---|---|---|
+| Viewport | 1080×1920 | Risoluzione base verticale |
+| Finestra su PC | 540×960 | Metà dimensione, per stare sullo schermo del PC |
+| Stretch | `canvas_items` + `expand` | Si adatta a telefoni con proporzioni diverse senza bande nere |
+| Orientamento | Portrait | Gioco verticale |
+| Renderer | Mobile | Adatto ai telefoni Android |
+| Texture | ETC2/ASTC | Compressione richiesta da Android |
+| Input | Tocco emulato dal mouse | Su PC il mouse si comporta come un dito |
+
+## Comandi utili
 ```
 # Aprire l'editor sul progetto
 godot --editor --path C:\SourceCode\kessler-line
 
-# Lanciare tutti i test GUT senza grafica
-godot --headless --path . -s addons/gut/gut_cmdln.gd -gdir=res://tests -gexit
+# Lanciare tutti i test GUT senza grafica (opzioni in .gutconfig.json)
+godot --headless --path . -s addons/gut/gut_cmdln.gd
 
 # Simulare partite IA contro IA (da M3)
 godot --headless --path . -s tools/simulate.gd -- --games=100 --seed=1

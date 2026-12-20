@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "ui": {
+    "background": "#0A1020",
+    "background_deep": "#05080F",
+    "panel": "#121B33",
+    "panel_border": "#24365E",
+    "grid": "#1C2A4A",
+    "text": "#E6F1FF",
+    "text_dim": "#8CA0C0",
+    "highlight": "#2FE6FF",
+    "damage": "#FF3B4E",
+    "heal": "#3DFFA0",
+    "energy": "#7FD8FF",
+    "scrap": "#C9A66B",
+    "legendary": "#FFC23D"
+  },
+  "factions": {
+    "concord": {
+      "name_key": "FACTION_CONCORD",
+      "primary": "#3D8BFF",
+      "secondary": "#EAF2FF",
+      "accent": "#9CC8FF",
+      "dark": "#10284F",
+      "shape": "squared_symmetric"
+    },
+    "scrappers": {
+      "name_key": "FACTION_SCRAPPERS",
+      "primary": "#FF7A1A",
+      "secondary": "#B5532A",
+      "accent": "#FFC08A",
+      "dark": "#3A1A0C",
+      "shape": "asymmetric_welded"
+    },
+    "neutral": {
+      "name_key": "FACTION_NEUTRAL",
+      "primary": "#9AA3AD",
+      "secondary": "#2EC4B6",
+      "accent": "#BFF5EE",
+      "dark": "#1E2A2E",
+      "shape": "rounded_modular"
+    }
+  },
+  "lines": {
+    "canvas": 256,
+    "grid": 8,
+    "outline": 4,
+    "detail": 2,
+    "glow_blur": 3,
+    "glow_opacity": 0.6
+  }
+}
