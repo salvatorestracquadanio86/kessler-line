@@ -1,0 +1,27 @@
+# Godot
+.godot/
+*.import.tmp
+export_presets.cfg.bak
+
+# Build ed export
+/build/
+*.apk
+*.aab
+*.idsig
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Asset di prova e anteprime temporanee
+/art/_preview/
+
+# Obsidian (impostazioni locali del vault)
+docs/.obsidian/workspace*.json
+docs/.obsidian/cache
+
+# Sistema
+Thumbs.db
+desktop.ini
+.DS_Store
