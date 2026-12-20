@@ -1,0 +1,12 @@
+# Fine riga LF per tutti i file di testo (convenzione di Godot)
+* text=auto eol=lf
+
+# File binari
+*.png binary
+*.jpg binary
+*.ogg binary
+*.wav binary
+*.ttf binary
+*.otf binary
+*.apk binary
+*.keystore binary
